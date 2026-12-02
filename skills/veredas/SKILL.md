@@ -46,3 +46,13 @@ Fontes lidas: `sertaodigitalorg/VEREDAS/docs/arquitetura-geral.md` e `docs/cenar
 **Documentado:** o Core detém o cadastro mestre e governança; Edge recebe carga operacional e deve persistir eventos localmente; PWA possui perfis operacionais. A documentação descreve sincronização posterior e roteiros de teste de educação, saúde, gestão de rotas e páginas públicas.
 
 **Critérios antes da ativação:** verificar código e testes para persistência SQLite, reconciliação sem duplicidade, transições offline/online, segurança e segregação de dados; executar cenários de educação/saúde em ambiente controlado. O documento de cenários é um roteiro, não resultado de testes.
+
+## Baseline funcional 2026-12-02 e proposta de ativação
+
+Drive MASTER: Acervo Institucional VEREDAS, especificação MVP 1.0. Instância independente por município, não SaaS; Saúde e Educação na mesma instância; órgãos e autarquias, instalações compartilhadas ou exclusivas, lotação distinta da localização, frota, motoristas, escalas, identificação QR/NFC/RFID, retirada/devolução com fotos exigidas e GPS. Identificadores não autenticam usuários; garagem compartilhada não concede acesso à frota alheia. Solicitações, passageiros, embarque escolar offline, SETE e PNATE são evolução. Hierarquia configurável, RBAC organizacional, cadastros unificados e distribuição Docker versionada são propostas técnicas.
+
+Inspeção estática preliminar: Core possui entidades Saúde/Educação, User com roles globais e SanitaryTransport.vehicle textual; PWA motorista resolve contexto; Edge local-store possui SQLite WAL e outbox com event_id único. Não comprova fluxo transacional, segurança ou reconciliação. Divergência Angular admin/Twig a validar. Revalidar código e testes na revisão atual.
+
+Gate: [Technical Decision Gate — Issue #2](https://github.com/sertaodigitalorg/VEREDAS/issues/2). Carregar Skill institucional, manifestos, regras locais, código e ADRs; aplicar READ/WRITE/ACCESS, Technical Decision Gate, testes e revisão por PR. Usar dados sintéticos; não publicar fotos, GPS, dados pessoais ou secrets. Cross-Layer Impact Check e handoff quando necessário.
+
+A ativação continua condicionada aos critérios anteriores e revisão humana; registro no índice como inactive permite descoberta da lacuna sem autorizar uso como Skill ativa.

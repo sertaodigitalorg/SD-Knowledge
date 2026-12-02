@@ -28,6 +28,14 @@ knowledge_architecture:
     depends_on:
       - sertaodigital-core
 
+  - name: veredas
+    type: product-context
+    status: inactive
+    description: "VEREDAS — gestão municipal de transportes e mobilidade pública; ativação pendente de validação"
+    location: skills/veredas/
+    depends_on:
+      - sertaodigital-core
+
 documentation:
   - SDKA.md
   - SOURCE_OF_TRUTH.md
