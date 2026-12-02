@@ -8,6 +8,8 @@ O formato segue [Keep a Changelog](https://keepachangelog.com/).
 
 ### Added
 
+- Registro da Skill VEREDAS no índice como inactive, com baseline e critérios de ativação
+
 - Política central READ / WRITE / ACCESS e estados padronizados de falha
 - Descoberta e roteamento governado dos pacotes GPT_SOURCE
 - Requisitos explícitos de autoridade, segurança e autorização no Technical Decision Gate
