@@ -53,6 +53,6 @@ Drive MASTER: Acervo Institucional VEREDAS, especificação MVP 1.0. Instância 
 
 Inspeção estática preliminar: Core possui entidades Saúde/Educação, User com roles globais e SanitaryTransport.vehicle textual; PWA motorista resolve contexto; Edge local-store possui SQLite WAL e outbox com event_id único. Não comprova fluxo transacional, segurança ou reconciliação. Divergência Angular admin/Twig a validar. Revalidar código e testes na revisão atual.
 
-Gate: https://github.com/sertaodigitalorg/VEREDAS/issues/2. Carregar Skill institucional, manifestos, regras locais, código e ADRs; aplicar READ/WRITE/ACCESS, Technical Decision Gate, testes e revisão por PR. Usar dados sintéticos; não publicar fotos, GPS, dados pessoais ou secrets. Cross-Layer Impact Check e handoff quando necessário.
+Gate: [Technical Decision Gate — Issue #2](https://github.com/sertaodigitalorg/VEREDAS/issues/2). Carregar Skill institucional, manifestos, regras locais, código e ADRs; aplicar READ/WRITE/ACCESS, Technical Decision Gate, testes e revisão por PR. Usar dados sintéticos; não publicar fotos, GPS, dados pessoais ou secrets. Cross-Layer Impact Check e handoff quando necessário.
 
 A ativação continua condicionada aos critérios anteriores e revisão humana; registro no índice como inactive permite descoberta da lacuna sem autorizar uso como Skill ativa.
