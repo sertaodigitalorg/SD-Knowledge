@@ -6,6 +6,11 @@ O formato segue [Keep a Changelog](https://keepachangelog.com/).
 
 ## [Unreleased]
 
+### Institucionalização SDKA — 2026-12-03
+
+- Protocolo bidirecional, template universal, estados de handoff e onboarding obrigatório.
+- Alinhamento com as três políticas MASTER atualizadas no Drive; adoção progressiva por produto.
+
 ### Added
 
 - Registro da Skill VEREDAS no índice como inactive, com baseline e critérios de ativação
