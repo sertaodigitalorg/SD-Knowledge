@@ -1,6 +1,6 @@
 # Prompt Handoff Standard
 
-Padrão formal para transferência de responsabilidade entre camadas quando não há acesso direto.
+Padrão formal de sincronização, transferência e rastreabilidade entre camadas.
 
 ---
 
@@ -66,7 +66,7 @@ type: TECHNICAL | FUNCTIONAL | null
 origin_layer: functional | technical | null
 target_layer: functional | technical | null
 product: string | null
-status: PENDING | IN_PROGRESS | COMPLETED | CANCELLED | null
+status: PENDING_SYNC | IN_PROGRESS | PENDING_VALIDATION | BLOCKED | SYNCED | CLOSED | CANCELLED | null
 ```
 
 O nome historico `functional.handoff.*` nao deve limitar a leitura apenas a
@@ -300,7 +300,7 @@ Exemplo:
 **Tipo:** TECHNICAL | FUNCTIONAL  
 **Data:** [ISO 8601]  
 **Produto:** [nome]  
-**Status:** PENDING | IN_PROGRESS | COMPLETED | CANCELLED
+**Status:** PENDING_SYNC | IN_PROGRESS | PENDING_VALIDATION | BLOCKED | SYNCED | CLOSED | CANCELLED
 
 ---
 
@@ -726,3 +726,22 @@ Tracking de handoff:
 
 **Versão:** 1.0.0  
 **Última atualização:** 2026-08-15
+
+
+## Protocolo institucional de sincronização — 2026-12-03
+
+Aplicável a todos os produtos, projetos, pesquisas e iniciativas. Drive é MASTER institucional, funcional e operacional funcional; GitHub é MASTER técnico. Handoff não é MASTER. GPT_SOURCE e Source Pack são derivados.
+
+- Drive: área de controle existente do produto, preferencialmente `00_CONTROLE_E_REFERENCIAS/handoff/` ou `00_CONTROLE_FUNCIONAL/handoff/`. Não duplicar diretórios.
+- GitHub: `docs/handoff/`. Sem repositório, manter registro no Drive.
+- Consultar ambos os handoffs e os MASTERS; identificar impacto cruzado, versões e divergências.
+- Verificar READ, WRITE e ACCESS separadamente segundo SOURCE_OF_TRUTH. Não confundir falha de descoberta com ausência.
+- Sincronizar diretamente quando autorizado; registrar handoff persistente quando houver pendência, revisão, transferência ou evidência necessária. Não copiar conteúdo restrito entre plataformas.
+- Divergências exigem validação humana. GitHub usa branch/PR; merge, deploy e alterações de infraestrutura exigem autorização própria.
+- Registrar responsável, data, fontes, versões, autorização, mudanças, dependências e evidências de releitura. Não declarar integração antes de confirmar o destino.
+- Estados canônicos: PENDING_SYNC, IN_PROGRESS, PENDING_VALIDATION, BLOCKED, SYNCED, CLOSED. CANCELLED permanece estado histórico de cancelamento, não equivale a sincronização. PENDING legado corresponde a PENDING_SYNC; COMPLETED legado exige verificação antes de mapear a SYNCED ou CLOSED.
+- Onboarding: confirmar vínculos bilaterais, áreas de handoff, acesso, Skill, AGENTS e manifesto. Adoção progressiva nos existentes, sem criar repositórios desnecessários.
+- Regenerar derivados a partir dos MASTERS aprovados; indicar origem, versão, data e classificação.
+- Referência piloto: Observatório Mandacaru; aceite produtivo e sincronização do Manual Operacional continuam pendentes conforme decisão específica.
+
+Template: [HANDOFF.template.md](../examples/HANDOFF.template.md).

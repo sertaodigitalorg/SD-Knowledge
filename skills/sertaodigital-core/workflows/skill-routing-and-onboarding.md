@@ -84,3 +84,8 @@ python scripts/sdka_task_guidance.py "Sou novo e preciso corrigir um erro no Leg
 As categorias reconhecidas são correção (`bugfix`), nova funcionalidade (`feature`), documentação (`documentation`), arquitetura (`architecture`), aprendizado (`learning`) e testes (`testing`). Quando houver múltiplos objetivos concretos sem prioridade definida, retornar `clarification_required`. O agente deve confirmar a intenção, o resultado esperado e o escopo antes de criar ou executar alterações.
 
 O roteiro é uma **sugestão de orientação**, não substitui os workflows e ADRs específicos do repositório nem comprova que uma instrução foi executada. Não presume privilégio de acesso, autorização de produção ou aprovação de PR. As regras normativas permanecem nos documentos MASTER.
+
+
+## Onboarding documental obrigatório
+
+Localize a área de controle do produto no Drive e o repositório oficial. Verifique se há handoff existente; use a estrutura canônica sem duplicar. Registre links bilaterais em AGENTS e manifesto, confirme READ/WRITE/ACCESS e aplique `docs/PROMPT_HANDOFF_STANDARD.md` e `examples/HANDOFF.template.md`. Sem repositório, mantenha o registro no Drive. Não declare adequação sem evidências.

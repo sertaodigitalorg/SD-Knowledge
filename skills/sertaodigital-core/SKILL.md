@@ -410,3 +410,8 @@ Para questões sobre esta Skill:
 **Versão:** 1.0.0  
 **Última atualização:** 2026-08-15  
 **Status:** Active
+
+
+## Handoff persistente e onboarding
+
+Aplique o protocolo canônico `docs/PROMPT_HANDOFF_STANDARD.md` e o template `examples/HANDOFF.template.md`. A sincronização direta autorizada é preferencial; registre pendências, revisão, transferência e evidências nos handoffs do produto. Não declare SYNCED sem releitura e confirmação de integração. Derivados devem ser regenerados após aprovação dos MASTERS.

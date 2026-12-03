@@ -242,3 +242,8 @@ Para questões não documentadas:
 
 **Versão:** 1.0.0  
 **Última atualização:** 2026-08-15
+
+
+## Handoff institucional obrigatório
+
+Aplique `docs/PROMPT_HANDOFF_STANDARD.md` e `examples/HANDOFF.template.md` em tarefas com impacto cruzado. Consulte os registros do produto em Drive e GitHub, verifique acessos e preserve pendências até confirmação. O onboarding deve registrar os vínculos bilaterais.
