@@ -322,3 +322,8 @@ Utilize os canais institucionais oficiais do Sertão Digital.
 **Última atualização:** 2026-08-15  
 **Versão:** 1.0.0  
 **Status:** Foundational Release
+
+
+## Sincronização institucional
+
+O [protocolo canônico](docs/PROMPT_HANDOFF_STANDARD.md) e o [template universal](examples/HANDOFF.template.md) aplicam-se a todos os produtos e projetos, inclusive onboarding. Consulte ambos os MASTERS e os handoffs; preserve pendências e não duplique autoridade.
